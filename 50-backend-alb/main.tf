@@ -15,7 +15,7 @@ resource "aws_lb" "backend" {
     )
 }
 
-resourec "aws_lb_listener" "http" {
+resourece "aws_lb_listener" "http" {
    load_balancer_arn = aws_lb.backend.arn
    port              = "80"
    protocol          = "HTTP"
@@ -44,5 +44,5 @@ resource "aws_route53_record" "backend_alb" {
     }
 
     allow_overwrite  = true
-    
+
 }
