@@ -34,4 +34,3 @@ resource "aws_route53_record" "rabbitmq" {
   allow_overwrite = true
 }
 
-Z09258903GSH6PH8RY6XB
