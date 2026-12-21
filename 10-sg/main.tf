@@ -16,7 +16,7 @@ module "redis_sg" {
 
 module "sg" {
     count = length(var.sg_names)
-    source = "git::https://github.com/daws-92s/terraform-aws-sg.git?ref=main"
+    source = "git::https://github.com/PMahendra-MS/terraform-aws-sg.git?ref=main"
     project = var.project
     environment = var.environment
     sg_name = replace(var.sg_names[count.index], "_", "-")
