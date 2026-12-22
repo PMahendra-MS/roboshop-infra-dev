@@ -26,6 +26,7 @@ default_action {
     fixed_response {
         content_type  = "text/html"
         message_body  = "<h1>Hi, Ima from Backend ALB </h1>"
+        status_code  = "200"
     }
 }
   
