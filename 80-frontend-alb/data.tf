@@ -4,7 +4,7 @@ data "aws_ssm_parameter" "frontend_alb_sg_id" {
 }
 
 data "aws_ssm_parameter" "public_subnet_ids" {
-    name  = "/${var.project}/${bvar.environment}/public_subnet_ids"
+    name  = "/${var.project}/${var.environment}/public_subnet_ids"
     
 }
 

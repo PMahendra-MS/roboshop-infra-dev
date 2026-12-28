@@ -3,7 +3,7 @@ variable "project" {
 
 }
 
-variable "evironment" {
+variable "environment" {
     default = "dev"
 }
 
